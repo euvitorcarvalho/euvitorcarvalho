@@ -5,9 +5,6 @@ name: Vitor Carvalho
 location: Salvador, Bahia, Brazil 🇧🇷
 education: Análise e Desenvolvimento de Sistemas (ADS) — IFBA Salvador
 
-involvement:
-  - Labrasoft (Software Development Lab — IFBA)
-
 focus: Frontend (React / Next.js / TypeScript), evolving toward full stack
 
 currently_building:
